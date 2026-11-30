@@ -14,3 +14,6 @@ jasper is not something created by God, it is something created and then transfo
 the wall is first for expression and second for protection. if we lose our expression we will also lose our protection.
 
 the foundations of the wall were the twelve apostles. these foundations are not side by side but layered one on top of the other. the first foundation is jasper and the aall is jasper, signifying that the foundation starts with jasper, the expression of God, and consummates with jasper. that they build on each other mean that the ministries of the apostles do not compete with each other but build upon each other, even though they are different. for example, Peter had a fishing ministry, of bringing people into the church. Paul had a perfecting ministry, of building up those whom Peter had brought in. John had a mending ministry, mending the nets of Peter and Paul that has been torn by the opposers. this is how we should be today, not in competition with each other, but building upon one another.
+
+> We need different ministries, yet they must be layer upon layer. All the ministries must lead to one appearance--the appearance of today's church and of the coming New Jerusalem.
+
