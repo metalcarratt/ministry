@@ -16,3 +16,7 @@ to the law. christs death was a matter of the law and so was His resurrection. o
 needing to die was according to the law, christs dying on our behalf was according to
 the law, our repenting, confessing and receiving what Christ did was accorsing to the
 law.
+
+at each gate stands an angel. the angels are ministering spirits, for our salvation. they are eagerly watching to see the salvation of the sons of God. as the slaves in the kingdom of God, they are in anticipation concerning the heirs of the kingdom overcoming to inherit the kingdom. thus, they stand at the gates, watching all those who enter in.
+
+> according to the ancient custom among the jews in palestine, the servants were concerned that the heirs would receive their portion and inheritance. likewise, the angels, the servants in our Father's family, are very concerned about our inheritance and about the fact that the heirs have been lost and fallen aaay. thus the angelic gatekeepers are waiting for us to come back. when they see us returning, they rejoice and immediately begin to minister to us, gladly helping the repentant heirs enjoy their legal inheritance.
