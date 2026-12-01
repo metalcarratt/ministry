@@ -10,3 +10,9 @@ luke 15 shows three parables, the son as the shepherd, the Father, and thr Spiri
 the gates are pearl. this signifies the death and resurrection of Christ that secretes
 His life juice over us to transform us. "of only one pearl" means the redemption of
 Christ is unique.
+
+the names of the twelve tribes on the gates indicates that the entrance is according
+to the law. christs death was a matter of the law and so was His resurrection. our
+needing to die was according to the law, christs dying on our behalf was according to
+the law, our repenting, confessing and receiving what Christ did was accorsing to the
+law.
