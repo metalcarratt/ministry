@@ -16,3 +16,5 @@ the river in the Bible:
 - exo 17, psa 78:16, streams came out of the rock, running down like rivers
 - john 4:10, jesus gives the living water, v14, whoever drinks this water will live forever
 - john 7, out of his innermost being will come rivers of living water
+
+> Through my experience I saw that whenever I submitted to my redeeming God, willing to take Him as my head, I immediately sensed something living flowing within me.
