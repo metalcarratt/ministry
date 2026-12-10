@@ -16,3 +16,10 @@ exerting our authority. we reign by supply others with grace. this grace results
 authority.
 
 no curse. any form of hatred, gossip, criticism is a curse. weakness and deadness are also a sign of a curse. we dont want to be under any curse. we dont want our church to be under any curse, and we dont want to come under a curse others are under by coming into their presence when they are arguing, etc.
+
+the other blessings:
+- serving God and the Lamb
+- seeing the face of God
+- having the name of God and the Lamb on their foreheads
+- God illumining them
+- reigning forever
