@@ -18,3 +18,7 @@ the river in the Bible:
 - john 7, out of his innermost being will come rivers of living water
 
 > Through my experience I saw that whenever I submitted to my redeeming God, willing to take Him as my head, I immediately sensed something living flowing within me.
+
+the river is in the divine nature and is crystal clear and bright, meaning that when we are under the throne and have the flow, everything becomes clear to us.
+
+> Many Christians have been told they can know God's will by reading the scriptures. In the past I tried to know God's will in this way. But the more of the scriptures I read the more blind I became, because in my reading of the Bible I exercised my mentality to understand what the scriptures were saying and what they were telling me to do. ... Instead of trying to know God's will by analysing the scriptures, we should say, "Lord Jesus, I love You and I submit myself to Your headship and authority. Lord, establish Your throne in my entire being." If you do this you will immediately enjoy the inner flow, and this floe will make you crystal clear in the divine life.
