@@ -22,3 +22,5 @@ he is the alpha and the omega. this means He is the One who can do it.
 the bright morning star.
 
 v17 three comes: the desire for tge Lord to come, the desire for the one who hears to come, and the response of that hearer in coming.
+
+our final need is grace to receive, keep and live all the things in this book.
