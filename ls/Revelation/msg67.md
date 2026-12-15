@@ -19,3 +19,6 @@ he is the alpha and the omega. this means He is the One who can do it.
 > as our Omega, and as our everything. And He will certainly accomplish everything
 > He has promised in this book. All we need to do is exercise faith in Him.
 
+the bright morning star.
+
+v17 three comes: the desire for tge Lord to come, the desire for the one who hears to come, and the response of that hearer in coming.
