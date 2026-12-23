@@ -10,3 +10,11 @@ mixed animals not yoked together to plow together - believers and unbelievers no
 
 twisted chords on the corners of the garments - and upon it a chord of blue. this signifies our human conduct and behaiour should be beautiful and under the binding of the heavenly government.
 
+more details such as sparing a mother bird, not muzzling an oxen treading the grain,
+not abhoring an edomite or egyptian. these show how fine and detailed God is. we
+should study not only the truth but matters such as these, so that we can know
+God's ways 
+
+> Let us learn God's ways and not merely learn doctrine. Let us learn what God is and
+> how He acts and behaves. If we take the Lord's way and what He is, we will be
+> transformed into His image.
