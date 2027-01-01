@@ -14,3 +14,8 @@ would rebel after he was gone. this in fact came true.
 > have the Recovery Version. However we should not have any trust in ourselves,
 > because we have a rebellious nature, a rebellious being. We are a constitution of
 > rebellion. Therefore, we surely need the Lord's mercy and grace.
+
+
+> Since we do not have the guarantee that we cna remain faithful to the Lord,
+> let us constantly come back to Him and inhale Him, receiving Him as the word
+> into our being.
